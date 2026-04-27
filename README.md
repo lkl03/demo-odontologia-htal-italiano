@@ -1,2 +1,7 @@
-# demo-odontologia-htal-italiano
-Demo web para Odontología Htal. Italiano — diseñada por eterlab.
+# Odontología Htal. Italiano
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
